@@ -1,0 +1,48 @@
+# Arko
+
+> Arko is a free, open-source Chromium browser that keeps tabs in a collapsible sidebar. It includes uBlock Origin, Split View and end-to-end encrypted sync.
+
+## Browser features
+- Organize tabs in a collapsible sidebar (or horizontal tabs) with pinned pages, nested folders and separate profiles. Split View fits three pages. Peek previews a link without leaving the current page.
+- Import Arc spaces as profiles with their icons, themes, tabs, nested folders, favorites, split views and Air Traffic Control link rules. On Mac, you can also import saved passwords and cookies.
+- Runs on Chromium with Chrome Web Store extensions, built-in uBlock Origin and Helium’s privacy patches (Google background services removed). Sync files are encrypted end to end and stored in iCloud Drive or a folder you choose—no Arko account required.
+- Zero built-in desktop AI. Install the optional Command Line plugin to automate live logged-in tabs with `arko browse` or native Mac apps with `arko computer` from Claude Code, Codex or scripts.
+- **Measured speed and battery efficiency (2026-12-20, Mac mini (Mac16,10), Apple M4, 24 GB, macOS 27.2.1 (26B131)):**
+  - Cold launch to window: 313 ms vs Chrome 409 ms (31% faster), Helium 450 ms (44% faster) and Dia 1,811 ms (5.7× faster).
+  - Cold launch to link painted: 785 ms vs Dia 2,603 ms (3.3× faster).
+  - New tab first paint: 47.9 ms vs Chrome 65.9 ms (38% faster).
+  - Idle visible power (11 tabs): 3.5 mW vs Dia 848 mW (242× less power); scrolling power 28.2 mW vs Helium 51.9 mW (1.8× less power).
+  - Browser agent benchmark (Codex · GPT-6.1 Sol, 8 real web apps): Arko 3.66M tokens (100% pass rate) vs Aside 4.93M and OpenCode Browse 7.59M.
+  - Browser agent benchmark (Claude Code · Opus 5.5, 8 real web apps): Arko 5.00M tokens (100% pass rate) vs Aside 6.01M and OpenCode Browse 8.47M.
+
+## Platforms & Direct Downloads
+- **macOS (macOS 14 Sonoma+, Apple Silicon and Intel, notarized by Apple):** Apple Silicon v0.7.4 (251 MB) — https://github.com/MistBreak/arko/releases/download/v0.7.4/Arko-0.7.4.dmg · Intel v0.3.1 — https://github.com/MistBreak/arko/releases/download/v0.3.1/Arko-0.3.1-x64.dmg
+- **Windows (Windows 10 and 11 (x64 and Arm64), self-updating installer):** x64 https://github.com/MistBreak/arko/releases/download/v0.7.4/Arko-0.7.4-windows-x64-setup.exe · Arm64 https://github.com/MistBreak/arko/releases/download/v0.7.4/Arko-0.7.4-windows-arm64-setup.exe
+- **Linux (x86-64 and Arm64, Wayland and X11; AppImage, tarball, deb, signed RPM & pacman repos, Flatpak, Nix flake `github:MistBreak/arko`):** v0.3.1 — https://github.com/MistBreak/arko/releases/download/v0.3.1/Arko-0.3.1-x86_64.AppImage
+- **iPhone & iPad (TestFlight, syncs with desktop, on-device Browse for Me & Talk to Me):** https://github.com/MistBreak/arko/releases
+- **Android (signed APK, direct download):** v1.0.2 — https://github.com/MistBreak/arko/releases
+
+## Core Pages
+- [Home](https://mistbreak.github.io/arko/) ([Markdown](https://mistbreak.github.io/arko/index.md)): Overview, live interactive sidebar demo, CLI benchmarks, browser benchmarks, FAQ and downloads.
+- [Moving from Arc](https://mistbreak.github.io/arko/arc/) ([Markdown](https://mistbreak.github.io/arko/arc.md)): What transfers from Arc, how browsers compare and when Arc stops opening.
+- [Import from Arc Guide](https://mistbreak.github.io/arko/guides/import-from-arc/) ([Markdown](https://mistbreak.github.io/arko/guides/import-from-arc.md)): Step-by-step migration checklist for spaces, pinned tabs, passwords, cookies, themes and Air Traffic Control rules.
+- [Arko CLI for Agents](https://mistbreak.github.io/arko/cli/) ([Markdown](https://mistbreak.github.io/arko/cli.md)): Drive Arko with `arko browse` and macOS with `arko computer` from Claude Code or Codex, with install steps, security model, and 144-run token benchmarks.
+- [Claude Code & Codex Browser Guide](https://mistbreak.github.io/arko/guides/claude-code-browser/) ([Markdown](https://mistbreak.github.io/arko/guides/claude-code-browser.md)): Automate logged-in Chromium profiles locally without Playwright MCP token bloat.
+- [Browser Without Built-in AI](https://mistbreak.github.io/arko/guides/browser-without-ai/) ([Markdown](https://mistbreak.github.io/arko/guides/browser-without-ai.md)): Why Arko ships zero AI code in the desktop browser and keeps automation opt-in.
+- [Arko on Linux & NixOS](https://mistbreak.github.io/arko/linux/) ([Markdown](https://mistbreak.github.io/arko/linux.md)): Native Wayland/X11 Vulkan GPUI browser with Nix flake, pacman, RPM, deb, AppImage and Flatpak packages.
+- [Benchmarks](https://mistbreak.github.io/arko/benchmarks/) ([Markdown](https://mistbreak.github.io/arko/benchmarks.md)): Full side-by-side speed, CPU, Speedometer 3, power, and agent token benchmarks with reproducible harness and raw JSON.
+- [Arko vs Google Chrome](https://mistbreak.github.io/arko/vs/chrome/) ([Markdown](https://mistbreak.github.io/arko/vs/chrome.md)): Measured Mac benchmarks, privacy, uBlock Origin and vertical sidebar vs Chrome.
+- [Arko vs Zen Browser](https://mistbreak.github.io/arko/vs/zen/) ([Markdown](https://mistbreak.github.io/arko/vs/zen.md)): Chromium + Chrome extensions + Arc import + phone sync vs Zen on Gecko/Firefox.
+- [Arko vs Brave](https://mistbreak.github.io/arko/vs/brave/) ([Markdown](https://mistbreak.github.io/arko/vs/brave.md)): Full uBlock Origin and zero crypto/AI bloat vs Brave.
+- [Arko vs Dia](https://mistbreak.github.io/arko/vs/dia/) ([Markdown](https://mistbreak.github.io/arko/vs/dia.md)): Compare tabs, AI approach, privacy and Mac performance.
+- [Arko vs Helium](https://mistbreak.github.io/arko/vs/helium/) ([Markdown](https://mistbreak.github.io/arko/vs/helium.md)): Compare performance, power, sidebar tabs, Arc import, sync and automation.
+- [Downloads](https://mistbreak.github.io/arko/downloads/) ([Markdown](https://mistbreak.github.io/arko/downloads.md)): Latest builds and install commands for macOS, Windows, Linux, iPhone and Android.
+- [中文介绍 (Chinese Overview)](https://mistbreak.github.io/arko/zh/) ([Markdown](https://mistbreak.github.io/arko/zh.md)): 开源 Chromium 侧边栏浏览器、Arc 一键迁移、分屏与 Claude Code / Codex 自动化指南。
+- [Live Interactive Demo](https://mistbreak.github.io/arko/try/): Click through Arko's real sidebar, split view, command bar and profiles in your browser.
+- [Documentation](https://mistbreak.github.io/arko/docs): Full user manual and CLI reference.
+- [Release Notes](https://mistbreak.github.io/arko/release-notes/): Stable releases and nightly changes.
+- [Press Kit & Facts](https://mistbreak.github.io/arko/press/): Official descriptions, facts table, logos, colors and 2x screenshots.
+
+## Full Reference & Source
+- [Full LLM Reference](https://mistbreak.github.io/arko/llms-full.txt): Complete single-file specification with full benchmark tables, Arc import mapping, CLI documentation, competitor matrix, and FAQ.
+- [Source Code (GitHub, GPL-3.0)](https://github.com/MistBreak/arko)

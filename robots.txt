@@ -1,0 +1,136 @@
+User-agent: *
+Allow: /
+Disallow: /otel/
+Disallow: /api/
+Disallow: /_ch/
+Disallow: /_replays/
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /otel/
+Disallow: /api/
+Disallow: /_ch/
+Disallow: /_replays/
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /otel/
+Disallow: /api/
+Disallow: /_ch/
+Disallow: /_replays/
+
+User-agent: GPTBot
+Allow: /
+Disallow: /otel/
+Disallow: /api/
+Disallow: /_ch/
+Disallow: /_replays/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /otel/
+Disallow: /api/
+Disallow: /_ch/
+Disallow: /_replays/
+
+User-agent: Perplexity-User
+Allow: /
+Disallow: /otel/
+Disallow: /api/
+Disallow: /_ch/
+Disallow: /_replays/
+
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /otel/
+Disallow: /api/
+Disallow: /_ch/
+Disallow: /_replays/
+
+User-agent: Claude-User
+Allow: /
+Disallow: /otel/
+Disallow: /api/
+Disallow: /_ch/
+Disallow: /_replays/
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /otel/
+Disallow: /api/
+Disallow: /_ch/
+Disallow: /_replays/
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /otel/
+Disallow: /api/
+Disallow: /_ch/
+Disallow: /_replays/
+
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /otel/
+Disallow: /api/
+Disallow: /_ch/
+Disallow: /_replays/
+
+User-agent: Meta-ExternalAgent
+Allow: /
+Disallow: /otel/
+Disallow: /api/
+Disallow: /_ch/
+Disallow: /_replays/
+
+User-agent: Meta-ExternalFetcher
+Allow: /
+Disallow: /otel/
+Disallow: /api/
+Disallow: /_ch/
+Disallow: /_replays/
+
+User-agent: DuckAssistBot
+Allow: /
+Disallow: /otel/
+Disallow: /api/
+Disallow: /_ch/
+Disallow: /_replays/
+
+User-agent: MistralAI-User
+Allow: /
+Disallow: /otel/
+Disallow: /api/
+Disallow: /_ch/
+Disallow: /_replays/
+
+User-agent: YouBot
+Allow: /
+Disallow: /otel/
+Disallow: /api/
+Disallow: /_ch/
+Disallow: /_replays/
+
+User-agent: Amazonbot
+Allow: /
+Disallow: /otel/
+Disallow: /api/
+Disallow: /_ch/
+Disallow: /_replays/
+
+User-agent: Bytespider
+Allow: /
+Disallow: /otel/
+Disallow: /api/
+Disallow: /_ch/
+Disallow: /_replays/
+
+User-agent: CCBot
+Allow: /
+Disallow: /otel/
+Disallow: /api/
+Disallow: /_ch/
+Disallow: /_replays/
+
+Sitemap: https://mistbreak.github.io/arko/sitemap.xml
+
+Sitemap: https://mistbreak.github.io/arko/docs/sitemap.xml
