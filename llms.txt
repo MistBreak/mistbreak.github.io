@@ -16,7 +16,7 @@
   - Browser agent benchmark (Claude Code · Opus 5.5, 8 real web apps): Arko 5.00M tokens (100% pass rate) vs Aside 6.01M and OpenCode Browse 8.47M.
 
 ## Platforms & Direct Downloads
-- **macOS (macOS 14 Sonoma+, Apple Silicon and Intel, notarized by Apple):** Apple Silicon v0.7.4 (251 MB) — https://github.com/MistBreak/arko/releases/download/v0.7.4/Arko-0.7.4.dmg · Intel v0.3.1 — https://github.com/MistBreak/arko/releases/download/v0.3.1/Arko-0.3.1-x64.dmg
+- **macOS (macOS 14 Sonoma+, Apple Silicon and Intel, notarized by Apple):** `brew install --cask MistBreak/tap/arko` · Apple Silicon v0.7.4 (251 MB) — https://github.com/MistBreak/arko/releases/download/v0.7.4/Arko-0.7.4.dmg · Intel v0.3.1 — https://github.com/MistBreak/arko/releases/download/v0.3.1/Arko-0.3.1-x64.dmg
 - **Windows (Windows 10 and 11 (x64 and Arm64), self-updating installer):** x64 https://github.com/MistBreak/arko/releases/download/v0.7.4/Arko-0.7.4-windows-x64-setup.exe · Arm64 https://github.com/MistBreak/arko/releases/download/v0.7.4/Arko-0.7.4-windows-arm64-setup.exe
 - **Linux (x86-64 and Arm64, Wayland and X11; AppImage, tarball, deb, signed RPM & pacman repos, Flatpak, Nix flake `github:MistBreak/arko`):** v0.3.1 — https://github.com/MistBreak/arko/releases/download/v0.3.1/Arko-0.3.1-x86_64.AppImage
 - **iPhone & iPad (TestFlight, syncs with desktop, on-device Browse for Me & Talk to Me):** https://github.com/MistBreak/arko/releases
